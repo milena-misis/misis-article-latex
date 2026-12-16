@@ -1,0 +1,146 @@
+[
+  {
+    "sigma": 0.001,
+    "method": "weighted_tuned",
+    "baseline": "weighted",
+    "difference": 0.0,
+    "low": 0.0,
+    "high": 0.0
+  },
+  {
+    "sigma": 0.001,
+    "method": "cvar_tuned",
+    "baseline": "cvar",
+    "difference": -0.0020666666666666667,
+    "low": -0.0058222222222222226,
+    "high": 0.0
+  },
+  {
+    "sigma": 0.001,
+    "method": "chance",
+    "baseline": "shortest",
+    "difference": 0.0045000000000000005,
+    "low": 0.0,
+    "high": 0.011777777777777778
+  },
+  {
+    "sigma": 0.0025,
+    "method": "weighted_tuned",
+    "baseline": "weighted",
+    "difference": 0.0,
+    "low": 0.0,
+    "high": 0.0
+  },
+  {
+    "sigma": 0.0025,
+    "method": "cvar_tuned",
+    "baseline": "cvar",
+    "difference": -0.0020666666666666667,
+    "low": -0.004744444444444445,
+    "high": -0.00038888888888888887
+  },
+  {
+    "sigma": 0.0025,
+    "method": "chance",
+    "baseline": "shortest",
+    "difference": 0.023166666666666665,
+    "low": 0.007944444444444443,
+    "high": 0.04184444444444444
+  },
+  {
+    "sigma": 0.005,
+    "method": "weighted_tuned",
+    "baseline": "weighted",
+    "difference": 0.0,
+    "low": 0.0,
+    "high": 0.0
+  },
+  {
+    "sigma": 0.005,
+    "method": "cvar_tuned",
+    "baseline": "cvar",
+    "difference": -0.0029666666666666665,
+    "low": -0.005255555555555556,
+    "high": -0.0011222222222222222
+  },
+  {
+    "sigma": 0.005,
+    "method": "chance",
+    "baseline": "shortest",
+    "difference": 0.07343333333333334,
+    "low": 0.039733333333333336,
+    "high": 0.11143333333333334
+  },
+  {
+    "sigma": 0.015,
+    "method": "weighted_tuned",
+    "baseline": "weighted",
+    "difference": -0.053177777777777775,
+    "low": -0.08428888888888889,
+    "high": -0.024377777777777776
+  },
+  {
+    "sigma": 0.015,
+    "method": "cvar_tuned",
+    "baseline": "cvar",
+    "difference": -0.0106,
+    "low": -0.0256,
+    "high": -0.00045555555555555556
+  },
+  {
+    "sigma": 0.015,
+    "method": "chance",
+    "baseline": "shortest",
+    "difference": 0.1852888888888889,
+    "low": 0.11214444444444445,
+    "high": 0.2659222222222222
+  },
+  {
+    "sigma": 0.03,
+    "method": "weighted_tuned",
+    "baseline": "weighted",
+    "difference": 0.015266666666666666,
+    "low": 0.013744444444444445,
+    "high": 0.01672222222222222
+  },
+  {
+    "sigma": 0.03,
+    "method": "cvar_tuned",
+    "baseline": "cvar",
+    "difference": -0.00041111111111111117,
+    "low": -0.0015444444444444444,
+    "high": 0.0006777777777777777
+  },
+  {
+    "sigma": 0.03,
+    "method": "chance",
+    "baseline": "shortest",
+    "difference": 0.06472222222222222,
+    "low": -0.053844444444444445,
+    "high": 0.17607777777777778
+  },
+  {
+    "sigma": 0.05,
+    "method": "weighted_tuned",
+    "baseline": "weighted",
+    "difference": -0.07533333333333334,
+    "low": -0.08397777777777778,
+    "high": -0.06781111111111111
+  },
+  {
+    "sigma": 0.05,
+    "method": "cvar_tuned",
+    "baseline": "cvar",
+    "difference": -0.0786,
+    "low": -0.08757777777777778,
+    "high": -0.07092222222222222
+  },
+  {
+    "sigma": 0.05,
+    "method": "chance",
+    "baseline": "shortest",
+    "difference": -0.14852222222222222,
+    "low": -0.15646666666666667,
+    "high": -0.1403
+  }
+]

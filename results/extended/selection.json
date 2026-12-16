@@ -1,0 +1,290 @@
+{
+  "0.001": {
+    "weighted": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.2159481690540375,
+      "risk": 1.6275591834961448e-06,
+      "expected_success": 0.9999983724408165,
+      "stress_success": 0.9999979655634377,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 10.0
+      },
+      "index": 2
+    },
+    "cell_threshold": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.2159481690540375,
+      "risk": 1.6275591834961448e-06,
+      "expected_success": 0.9999983724408165,
+      "stress_success": 0.9999979655634377,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "threshold": 0.9
+      },
+      "index": 0
+    },
+    "cvar": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.2159481690540375,
+      "risk": 1.6275591834961448e-06,
+      "expected_success": 0.9999983724408165,
+      "stress_success": 0.9999979655634377,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 1.0,
+        "alpha": 0.5
+      },
+      "index": 0
+    }
+  },
+  "0.0025": {
+    "weighted": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.257369525291347,
+      "risk": 0.00043128850975360976,
+      "expected_success": 0.9995687114902464,
+      "stress_success": 0.9994617641200959,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 10.0
+      },
+      "index": 2
+    },
+    "cell_threshold": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.267132632585129,
+      "risk": 0.00043128850975360976,
+      "expected_success": 0.9995687114902464,
+      "stress_success": 0.9994617641200959,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "threshold": 0.99
+      },
+      "index": 2
+    },
+    "cvar": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.257369525291347,
+      "risk": 0.00043128850975360976,
+      "expected_success": 0.9995687114902464,
+      "stress_success": 0.9994617641200959,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 1.0,
+        "alpha": 0.9
+      },
+      "index": 1
+    }
+  },
+  "0.005": {
+    "weighted": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.291887322155771,
+      "risk": 4.51490696680897e-16,
+      "expected_success": 0.9999999999999996,
+      "stress_success": 0.9999999999999994,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 10.0
+      },
+      "index": 2
+    },
+    "cell_threshold": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.301650429449554,
+      "risk": 4.51490696680897e-16,
+      "expected_success": 0.9999999999999996,
+      "stress_success": 0.9999999999999994,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "threshold": 0.95
+      },
+      "index": 1
+    },
+    "cvar": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.291887322155771,
+      "risk": 4.51490696680897e-16,
+      "expected_success": 0.9999999999999996,
+      "stress_success": 0.9999999999999994,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 1.0,
+        "alpha": 0.9
+      },
+      "index": 1
+    }
+  },
+  "0.015": {
+    "weighted": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.2967688758026625,
+      "risk": 0.0012386344965041097,
+      "expected_success": 0.9987613655034959,
+      "stress_success": 0.9984530400245826,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 1.0
+      },
+      "index": 1
+    },
+    "cell_threshold": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.306531983096444,
+      "risk": 0.0012387055988159813,
+      "expected_success": 0.998761294401184,
+      "stress_success": 0.9984529511468292,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "threshold": 0.9
+      },
+      "index": 0
+    },
+    "cvar": {
+      "cases": 30,
+      "found": 30,
+      "safe": 30,
+      "length": 6.2967688758026625,
+      "risk": 0.0012386344965041097,
+      "expected_success": 0.9987613655034959,
+      "stress_success": 0.9984530400245826,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 1.0,
+        "alpha": 0.5
+      },
+      "index": 0
+    }
+  },
+  "0.03": {
+    "weighted": {
+      "cases": 30,
+      "found": 30,
+      "safe": 24,
+      "length": 7.323867837495236,
+      "risk": 0.09224793255028133,
+      "expected_success": 0.9077520674497187,
+      "stress_success": 0.8860627444664961,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 300.0
+      },
+      "index": 5
+    },
+    "cell_threshold": {
+      "cases": 30,
+      "found": 30,
+      "safe": 10,
+      "length": 6.313435542469329,
+      "risk": 0.18949642757783383,
+      "expected_success": 0.8105035724221662,
+      "stress_success": 0.7722263926572281,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "threshold": 0.9
+      },
+      "index": 0
+    },
+    "cvar": {
+      "cases": 30,
+      "found": 30,
+      "safe": 24,
+      "length": 7.258876255218374,
+      "risk": 0.0925018328568946,
+      "expected_success": 0.9074981671431054,
+      "stress_success": 0.8857533893537246,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 10.0,
+        "alpha": 0.95
+      },
+      "index": 5
+    }
+  },
+  "0.05": {
+    "weighted": {
+      "cases": 30,
+      "found": 30,
+      "safe": 0,
+      "length": 6.306531983096444,
+      "risk": 0.8465184585508212,
+      "expected_success": 0.1534815414491788,
+      "stress_success": 0.1009692177522374,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 0.1
+      },
+      "index": 0
+    },
+    "cell_threshold": {
+      "cases": 30,
+      "found": 30,
+      "safe": 0,
+      "length": 6.746337777235085,
+      "risk": 0.8025995832793887,
+      "expected_success": 0.1974004167206113,
+      "stress_success": 0.13219408648588024,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "threshold": 0.9
+      },
+      "index": 0
+    },
+    "cvar": {
+      "cases": 30,
+      "found": 30,
+      "safe": 0,
+      "length": 6.306531983096444,
+      "risk": 0.8472785486383279,
+      "expected_success": 0.15272145136167217,
+      "stress_success": 0.10036154573477002,
+      "success": null,
+      "median_ms": null,
+      "params": {
+        "weight": 1.0,
+        "alpha": 0.95
+      },
+      "index": 2
+    }
+  }
+}

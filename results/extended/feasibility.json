@@ -1,0 +1,3782 @@
+[
+  {
+    "terrain": "hill",
+    "seed": 20,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 21,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 22,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 23,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 24,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 25,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 26,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 27,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 28,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 29,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 30,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 31,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 32,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 33,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 34,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 35,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 36,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 37,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 38,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 39,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 40,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 41,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 42,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 43,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 44,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 45,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 46,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 47,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 48,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 49,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 20,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 21,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 22,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 23,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 24,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 25,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 26,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 27,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 28,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 29,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 30,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 31,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 32,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 33,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 34,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 35,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 36,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 37,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 38,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 39,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 40,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 41,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 42,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 43,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 44,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 45,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 46,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 47,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 48,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 49,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 20,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 21,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 22,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 23,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 24,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 25,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 26,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 27,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 28,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 29,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 30,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 31,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 32,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 33,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 34,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 35,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 36,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 37,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 38,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 39,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 40,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 41,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 42,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 43,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 44,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 45,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 46,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 47,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 48,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 49,
+    "sigma": 0.001,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 20,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 21,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 22,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 23,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 24,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 25,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 26,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 27,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 28,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 29,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 30,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 31,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 32,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 33,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 34,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 35,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 36,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 37,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 38,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 39,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 40,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 41,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 42,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 43,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 44,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 45,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 46,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 47,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 48,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 49,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 20,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 21,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 22,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 23,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 24,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 25,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 26,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 27,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 28,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 29,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 30,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 31,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 32,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 33,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 34,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 35,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 36,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 37,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 38,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 39,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 40,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 41,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 42,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 43,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 44,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 45,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 46,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 47,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 48,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 49,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 20,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 21,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 22,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 23,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 24,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 25,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 26,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 27,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 28,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 29,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 30,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 31,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 32,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 33,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 34,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 35,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 36,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 37,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 38,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 39,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 40,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 41,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 42,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 43,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 44,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 45,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 46,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 47,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 48,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 49,
+    "sigma": 0.0025,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 20,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 21,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 22,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 23,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 24,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 25,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 26,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 27,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 28,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 29,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 30,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 31,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 32,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 33,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 34,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 35,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 36,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 37,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 38,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 39,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 40,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 41,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 42,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 43,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 44,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 45,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 46,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 47,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 48,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 49,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 20,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 21,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 22,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 23,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 24,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 25,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 26,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 27,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 28,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 29,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 30,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 31,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 32,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 33,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 34,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 35,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 36,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 37,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 38,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 39,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 40,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 41,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 42,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 43,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 44,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 45,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 46,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 47,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 48,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 49,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 20,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 21,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 22,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 23,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 24,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 25,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 26,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 27,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 28,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 29,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 30,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 31,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 32,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 33,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 34,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 35,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 36,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 37,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 38,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 39,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 40,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 41,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 42,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 43,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 44,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 45,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 46,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 47,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 48,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 49,
+    "sigma": 0.005,
+    "minimum_risk": 0.0,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 20,
+    "sigma": 0.015,
+    "minimum_risk": 1.420451245850909e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 21,
+    "sigma": 0.015,
+    "minimum_risk": 1.4391775923923325e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 22,
+    "sigma": 0.015,
+    "minimum_risk": 1.3483461814646704e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 23,
+    "sigma": 0.015,
+    "minimum_risk": 1.4260679352623725e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 24,
+    "sigma": 0.015,
+    "minimum_risk": 1.4580164644051368e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 25,
+    "sigma": 0.015,
+    "minimum_risk": 1.5401010959994825e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 26,
+    "sigma": 0.015,
+    "minimum_risk": 1.4453733866028867e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 27,
+    "sigma": 0.015,
+    "minimum_risk": 1.5325978611159668e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 28,
+    "sigma": 0.015,
+    "minimum_risk": 1.4158603491034597e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 29,
+    "sigma": 0.015,
+    "minimum_risk": 1.564363548273522e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 30,
+    "sigma": 0.015,
+    "minimum_risk": 1.5120732281072231e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 31,
+    "sigma": 0.015,
+    "minimum_risk": 1.364069167526334e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 32,
+    "sigma": 0.015,
+    "minimum_risk": 1.3827302975053606e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 33,
+    "sigma": 0.015,
+    "minimum_risk": 1.5530681274941424e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 34,
+    "sigma": 0.015,
+    "minimum_risk": 1.5746721825373027e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 35,
+    "sigma": 0.015,
+    "minimum_risk": 1.5651047968509599e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 36,
+    "sigma": 0.015,
+    "minimum_risk": 1.5304079769339668e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 37,
+    "sigma": 0.015,
+    "minimum_risk": 1.4997152412848086e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 38,
+    "sigma": 0.015,
+    "minimum_risk": 1.521561288578815e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 39,
+    "sigma": 0.015,
+    "minimum_risk": 1.426225563531373e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 40,
+    "sigma": 0.015,
+    "minimum_risk": 1.5186650372114875e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 41,
+    "sigma": 0.015,
+    "minimum_risk": 1.489844068214093e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 42,
+    "sigma": 0.015,
+    "minimum_risk": 1.4903608443123987e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 43,
+    "sigma": 0.015,
+    "minimum_risk": 1.360101539823093e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 44,
+    "sigma": 0.015,
+    "minimum_risk": 1.550069487686851e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 45,
+    "sigma": 0.015,
+    "minimum_risk": 1.4472438531546539e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 46,
+    "sigma": 0.015,
+    "minimum_risk": 1.4152408335101555e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 47,
+    "sigma": 0.015,
+    "minimum_risk": 1.5006835664026185e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 48,
+    "sigma": 0.015,
+    "minimum_risk": 1.5555216824115323e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 49,
+    "sigma": 0.015,
+    "minimum_risk": 1.3664626841247774e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 20,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 21,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 22,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 23,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 24,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 25,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 26,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 27,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 28,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 29,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 30,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 31,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 32,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 33,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 34,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 35,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 36,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 37,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 38,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 39,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 40,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 41,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 42,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 43,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 44,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 45,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 46,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 47,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 48,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 49,
+    "sigma": 0.015,
+    "minimum_risk": 1.0606862063674965e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 20,
+    "sigma": 0.015,
+    "minimum_risk": 1.420451245850909e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 21,
+    "sigma": 0.015,
+    "minimum_risk": 1.4391775923923325e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 22,
+    "sigma": 0.015,
+    "minimum_risk": 1.3483461814646704e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 23,
+    "sigma": 0.015,
+    "minimum_risk": 1.4260679352623725e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 24,
+    "sigma": 0.015,
+    "minimum_risk": 1.4580164644051368e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 25,
+    "sigma": 0.015,
+    "minimum_risk": 1.5401010959994825e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 26,
+    "sigma": 0.015,
+    "minimum_risk": 1.4453733866028867e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 27,
+    "sigma": 0.015,
+    "minimum_risk": 1.5325978611159668e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 28,
+    "sigma": 0.015,
+    "minimum_risk": 1.4158603491034597e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 29,
+    "sigma": 0.015,
+    "minimum_risk": 1.564363548273522e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 30,
+    "sigma": 0.015,
+    "minimum_risk": 1.5120732281072231e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 31,
+    "sigma": 0.015,
+    "minimum_risk": 1.364069167526334e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 32,
+    "sigma": 0.015,
+    "minimum_risk": 1.3827302975053606e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 33,
+    "sigma": 0.015,
+    "minimum_risk": 1.5530681274941424e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 34,
+    "sigma": 0.015,
+    "minimum_risk": 1.5746721825373027e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 35,
+    "sigma": 0.015,
+    "minimum_risk": 1.5651047968509599e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 36,
+    "sigma": 0.015,
+    "minimum_risk": 1.5304079769339668e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 37,
+    "sigma": 0.015,
+    "minimum_risk": 1.4997152412848086e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 38,
+    "sigma": 0.015,
+    "minimum_risk": 1.521561288578815e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 39,
+    "sigma": 0.015,
+    "minimum_risk": 1.426225563531373e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 40,
+    "sigma": 0.015,
+    "minimum_risk": 1.5186650372114875e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 41,
+    "sigma": 0.015,
+    "minimum_risk": 1.489844068214093e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 42,
+    "sigma": 0.015,
+    "minimum_risk": 1.4903608443123987e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 43,
+    "sigma": 0.015,
+    "minimum_risk": 1.360101539823093e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 44,
+    "sigma": 0.015,
+    "minimum_risk": 1.550069487686851e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 45,
+    "sigma": 0.015,
+    "minimum_risk": 1.4472438531546539e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 46,
+    "sigma": 0.015,
+    "minimum_risk": 1.4152408335101555e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 47,
+    "sigma": 0.015,
+    "minimum_risk": 1.5006835664026185e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 48,
+    "sigma": 0.015,
+    "minimum_risk": 1.5555216824115323e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 49,
+    "sigma": 0.015,
+    "minimum_risk": 1.3664626841247774e-06,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 20,
+    "sigma": 0.03,
+    "minimum_risk": 0.09207911907974631,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 21,
+    "sigma": 0.03,
+    "minimum_risk": 0.09314219123764043,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 22,
+    "sigma": 0.03,
+    "minimum_risk": 0.08935013685174446,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 23,
+    "sigma": 0.03,
+    "minimum_risk": 0.09444136860073656,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 24,
+    "sigma": 0.03,
+    "minimum_risk": 0.09462305182646234,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 25,
+    "sigma": 0.03,
+    "minimum_risk": 0.10012771430435463,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 26,
+    "sigma": 0.03,
+    "minimum_risk": 0.09373821742138277,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 27,
+    "sigma": 0.03,
+    "minimum_risk": 0.09928690797512511,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 28,
+    "sigma": 0.03,
+    "minimum_risk": 0.09323624929381209,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 29,
+    "sigma": 0.03,
+    "minimum_risk": 0.10143451348691049,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 30,
+    "sigma": 0.03,
+    "minimum_risk": 0.09666350126327342,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 31,
+    "sigma": 0.03,
+    "minimum_risk": 0.0907220933302543,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 32,
+    "sigma": 0.03,
+    "minimum_risk": 0.09053073481507064,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 33,
+    "sigma": 0.03,
+    "minimum_risk": 0.1006760809554674,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 34,
+    "sigma": 0.03,
+    "minimum_risk": 0.10191917436561193,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 35,
+    "sigma": 0.03,
+    "minimum_risk": 0.10075357460683927,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 36,
+    "sigma": 0.03,
+    "minimum_risk": 0.09998489691435401,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 37,
+    "sigma": 0.03,
+    "minimum_risk": 0.09766305983277195,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 38,
+    "sigma": 0.03,
+    "minimum_risk": 0.09818263587993598,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 39,
+    "sigma": 0.03,
+    "minimum_risk": 0.09149819927550432,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 40,
+    "sigma": 0.03,
+    "minimum_risk": 0.09761839294626608,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 41,
+    "sigma": 0.03,
+    "minimum_risk": 0.09596273373016288,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 42,
+    "sigma": 0.03,
+    "minimum_risk": 0.09750162900219383,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 43,
+    "sigma": 0.03,
+    "minimum_risk": 0.08864275659547587,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 44,
+    "sigma": 0.03,
+    "minimum_risk": 0.10024000680045889,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 45,
+    "sigma": 0.03,
+    "minimum_risk": 0.0919612342958801,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 46,
+    "sigma": 0.03,
+    "minimum_risk": 0.09121330227606447,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 47,
+    "sigma": 0.03,
+    "minimum_risk": 0.09628316299415682,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 48,
+    "sigma": 0.03,
+    "minimum_risk": 0.10085357199613125,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 49,
+    "sigma": 0.03,
+    "minimum_risk": 0.08852161381645658,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 20,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 21,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 22,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 23,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 24,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 25,
+    "sigma": 0.03,
+    "minimum_risk": 0.08487507565623081,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 26,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 27,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 28,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 29,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 30,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 31,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 32,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 33,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 34,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 35,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 36,
+    "sigma": 0.03,
+    "minimum_risk": 0.08487507565623081,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 37,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 38,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 39,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 40,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 41,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 42,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 43,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 44,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 45,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 46,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 47,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 48,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "step",
+    "seed": 49,
+    "sigma": 0.03,
+    "minimum_risk": 0.0813392744617362,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 20,
+    "sigma": 0.03,
+    "minimum_risk": 0.09207911907974631,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 21,
+    "sigma": 0.03,
+    "minimum_risk": 0.09314219123764043,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 22,
+    "sigma": 0.03,
+    "minimum_risk": 0.08935013685174446,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 23,
+    "sigma": 0.03,
+    "minimum_risk": 0.09444136860073656,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 24,
+    "sigma": 0.03,
+    "minimum_risk": 0.09462305182646234,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 25,
+    "sigma": 0.03,
+    "minimum_risk": 0.10012771430435463,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 26,
+    "sigma": 0.03,
+    "minimum_risk": 0.09373821742138277,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 27,
+    "sigma": 0.03,
+    "minimum_risk": 0.09928690797512511,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 28,
+    "sigma": 0.03,
+    "minimum_risk": 0.09323624929381209,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 29,
+    "sigma": 0.03,
+    "minimum_risk": 0.10143451348691049,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 30,
+    "sigma": 0.03,
+    "minimum_risk": 0.09666350126327342,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 31,
+    "sigma": 0.03,
+    "minimum_risk": 0.0907220933302543,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 32,
+    "sigma": 0.03,
+    "minimum_risk": 0.09053073481507064,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 33,
+    "sigma": 0.03,
+    "minimum_risk": 0.1006760809554674,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 34,
+    "sigma": 0.03,
+    "minimum_risk": 0.10191917436561193,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 35,
+    "sigma": 0.03,
+    "minimum_risk": 0.10075357460683927,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 36,
+    "sigma": 0.03,
+    "minimum_risk": 0.09998489691435401,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 37,
+    "sigma": 0.03,
+    "minimum_risk": 0.09766305983277195,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 38,
+    "sigma": 0.03,
+    "minimum_risk": 0.09818263587993598,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 39,
+    "sigma": 0.03,
+    "minimum_risk": 0.09149819927550432,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 40,
+    "sigma": 0.03,
+    "minimum_risk": 0.09761839294626608,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 41,
+    "sigma": 0.03,
+    "minimum_risk": 0.09596273373016288,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 42,
+    "sigma": 0.03,
+    "minimum_risk": 0.09750162900219383,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 43,
+    "sigma": 0.03,
+    "minimum_risk": 0.08864275659547587,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 44,
+    "sigma": 0.03,
+    "minimum_risk": 0.10024000680045889,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 45,
+    "sigma": 0.03,
+    "minimum_risk": 0.0919612342958801,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 46,
+    "sigma": 0.03,
+    "minimum_risk": 0.09121330227606447,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 47,
+    "sigma": 0.03,
+    "minimum_risk": 0.09628316299415682,
+    "feasible": true
+  },
+  {
+    "terrain": "mixed",
+    "seed": 48,
+    "sigma": 0.03,
+    "minimum_risk": 0.10085357199613125,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 49,
+    "sigma": 0.03,
+    "minimum_risk": 0.08852161381645658,
+    "feasible": true
+  },
+  {
+    "terrain": "hill",
+    "seed": 20,
+    "sigma": 0.05,
+    "minimum_risk": 0.7722269432412722,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 21,
+    "sigma": 0.05,
+    "minimum_risk": 0.7743006782471544,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 22,
+    "sigma": 0.05,
+    "minimum_risk": 0.7673334984413274,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 23,
+    "sigma": 0.05,
+    "minimum_risk": 0.7790180671755441,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 24,
+    "sigma": 0.05,
+    "minimum_risk": 0.7781692930708135,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 25,
+    "sigma": 0.05,
+    "minimum_risk": 0.7961845423869565,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 26,
+    "sigma": 0.05,
+    "minimum_risk": 0.7758044591255038,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 27,
+    "sigma": 0.05,
+    "minimum_risk": 0.7882865902937626,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 28,
+    "sigma": 0.05,
+    "minimum_risk": 0.7753102694757428,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 29,
+    "sigma": 0.05,
+    "minimum_risk": 0.7926074174628692,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 30,
+    "sigma": 0.05,
+    "minimum_risk": 0.7817965289555282,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 31,
+    "sigma": 0.05,
+    "minimum_risk": 0.7698621873807525,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 32,
+    "sigma": 0.05,
+    "minimum_risk": 0.7694894443391748,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 33,
+    "sigma": 0.05,
+    "minimum_risk": 0.7903379296890422,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 34,
+    "sigma": 0.05,
+    "minimum_risk": 0.7930126308115669,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 35,
+    "sigma": 0.05,
+    "minimum_risk": 0.7933394092524503,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 36,
+    "sigma": 0.05,
+    "minimum_risk": 0.7971641649312018,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 37,
+    "sigma": 0.05,
+    "minimum_risk": 0.7877002270871293,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 38,
+    "sigma": 0.05,
+    "minimum_risk": 0.7840263080833557,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 39,
+    "sigma": 0.05,
+    "minimum_risk": 0.7713536029263283,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 40,
+    "sigma": 0.05,
+    "minimum_risk": 0.785428810200673,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 41,
+    "sigma": 0.05,
+    "minimum_risk": 0.7808110824236381,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 42,
+    "sigma": 0.05,
+    "minimum_risk": 0.7872351549543498,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 43,
+    "sigma": 0.05,
+    "minimum_risk": 0.7658207506759882,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 44,
+    "sigma": 0.05,
+    "minimum_risk": 0.7886339474500723,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 45,
+    "sigma": 0.05,
+    "minimum_risk": 0.7722931698430443,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 46,
+    "sigma": 0.05,
+    "minimum_risk": 0.7706315538404419,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 47,
+    "sigma": 0.05,
+    "minimum_risk": 0.7802741439499539,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 48,
+    "sigma": 0.05,
+    "minimum_risk": 0.7966470950301482,
+    "feasible": false
+  },
+  {
+    "terrain": "hill",
+    "seed": 49,
+    "sigma": 0.05,
+    "minimum_risk": 0.7655708391216024,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 20,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 21,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 22,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 23,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 24,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 25,
+    "sigma": 0.05,
+    "minimum_risk": 0.7665302714158613,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 26,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 27,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 28,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 29,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 30,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 31,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 32,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 33,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 34,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 35,
+    "sigma": 0.05,
+    "minimum_risk": 0.7665302714158613,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 36,
+    "sigma": 0.05,
+    "minimum_risk": 0.7665302714158613,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 37,
+    "sigma": 0.05,
+    "minimum_risk": 0.7665302714158613,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 38,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 39,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 40,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 41,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 42,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 43,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 44,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 45,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 46,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 47,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 48,
+    "sigma": 0.05,
+    "minimum_risk": 0.7665302714158613,
+    "feasible": false
+  },
+  {
+    "terrain": "step",
+    "seed": 49,
+    "sigma": 0.05,
+    "minimum_risk": 0.7512868120945837,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 20,
+    "sigma": 0.05,
+    "minimum_risk": 0.7722269432412722,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 21,
+    "sigma": 0.05,
+    "minimum_risk": 0.7743006782471544,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 22,
+    "sigma": 0.05,
+    "minimum_risk": 0.7673334984413274,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 23,
+    "sigma": 0.05,
+    "minimum_risk": 0.7790180671755441,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 24,
+    "sigma": 0.05,
+    "minimum_risk": 0.7847302310225467,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 25,
+    "sigma": 0.05,
+    "minimum_risk": 0.7968332639125546,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 26,
+    "sigma": 0.05,
+    "minimum_risk": 0.7831241271083972,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 27,
+    "sigma": 0.05,
+    "minimum_risk": 0.7882865902937626,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 28,
+    "sigma": 0.05,
+    "minimum_risk": 0.7753102694757428,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 29,
+    "sigma": 0.05,
+    "minimum_risk": 0.7926074174628692,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 30,
+    "sigma": 0.05,
+    "minimum_risk": 0.7817965289555282,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 31,
+    "sigma": 0.05,
+    "minimum_risk": 0.7698621873807525,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 32,
+    "sigma": 0.05,
+    "minimum_risk": 0.7694894443391748,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 33,
+    "sigma": 0.05,
+    "minimum_risk": 0.7903379296890422,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 34,
+    "sigma": 0.05,
+    "minimum_risk": 0.7930126308115669,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 35,
+    "sigma": 0.05,
+    "minimum_risk": 0.7962866484761935,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 36,
+    "sigma": 0.05,
+    "minimum_risk": 0.7971641649312018,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 37,
+    "sigma": 0.05,
+    "minimum_risk": 0.7909159512702282,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 38,
+    "sigma": 0.05,
+    "minimum_risk": 0.7840263080833557,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 39,
+    "sigma": 0.05,
+    "minimum_risk": 0.7713536029263283,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 40,
+    "sigma": 0.05,
+    "minimum_risk": 0.790372270192001,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 41,
+    "sigma": 0.05,
+    "minimum_risk": 0.7871625844034971,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 42,
+    "sigma": 0.05,
+    "minimum_risk": 0.7908025638188945,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 43,
+    "sigma": 0.05,
+    "minimum_risk": 0.7658207506759882,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 44,
+    "sigma": 0.05,
+    "minimum_risk": 0.7886339474500723,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 45,
+    "sigma": 0.05,
+    "minimum_risk": 0.7722931698430443,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 46,
+    "sigma": 0.05,
+    "minimum_risk": 0.7706315538404419,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 47,
+    "sigma": 0.05,
+    "minimum_risk": 0.7802741439499539,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 48,
+    "sigma": 0.05,
+    "minimum_risk": 0.7978300561386613,
+    "feasible": false
+  },
+  {
+    "terrain": "mixed",
+    "seed": 49,
+    "sigma": 0.05,
+    "minimum_risk": 0.7655708391216024,
+    "feasible": false
+  }
+]

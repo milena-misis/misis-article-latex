@@ -1,0 +1,150 @@
+{
+  "train_seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "test_seeds": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "sigmas": [
+    0.001,
+    0.0025,
+    0.005,
+    0.015,
+    0.03,
+    0.05
+  ],
+  "grid": {
+    "weighted": [
+      {
+        "weight": 0.1
+      },
+      {
+        "weight": 1.0
+      },
+      {
+        "weight": 10.0
+      },
+      {
+        "weight": 30.0
+      },
+      {
+        "weight": 100.0
+      },
+      {
+        "weight": 300.0
+      }
+    ],
+    "cell_threshold": [
+      {
+        "threshold": 0.9
+      },
+      {
+        "threshold": 0.95
+      },
+      {
+        "threshold": 0.99
+      },
+      {
+        "threshold": 0.995
+      },
+      {
+        "threshold": 0.999
+      }
+    ],
+    "cvar": [
+      {
+        "weight": 1.0,
+        "alpha": 0.5
+      },
+      {
+        "weight": 1.0,
+        "alpha": 0.9
+      },
+      {
+        "weight": 1.0,
+        "alpha": 0.95
+      },
+      {
+        "weight": 10.0,
+        "alpha": 0.5
+      },
+      {
+        "weight": 10.0,
+        "alpha": 0.9
+      },
+      {
+        "weight": 10.0,
+        "alpha": 0.95
+      },
+      {
+        "weight": 30.0,
+        "alpha": 0.5
+      },
+      {
+        "weight": 30.0,
+        "alpha": 0.9
+      },
+      {
+        "weight": 30.0,
+        "alpha": 0.95
+      },
+      {
+        "weight": 100.0,
+        "alpha": 0.5
+      },
+      {
+        "weight": 100.0,
+        "alpha": 0.9
+      },
+      {
+        "weight": 100.0,
+        "alpha": 0.95
+      }
+    ]
+  },
+  "selection": "lexicographic: maximize count of found paths with R<=0.1; then minimize mean length among found paths; then grid order",
+  "trials": 1000,
+  "timing_repeats": 3,
+  "stress": "p_eval=p_plan**1.25; hypothetical calibration error, no physical evidence",
+  "bootstrap": "2000 percentile replicates, resample seed clusters containing all three terrains",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39"
+}
