@@ -1,0 +1,202 @@
+[
+  {
+    "sigma": 0.005,
+    "method": "shortest",
+    "found": 30,
+    "cases": 30,
+    "length": 5.932902234765756,
+    "risk": 0.1222565567079079,
+    "median_ms": 0.1675345000080597,
+    "success": 0.8766666666666667
+  },
+  {
+    "sigma": 0.005,
+    "method": "weighted",
+    "found": 30,
+    "cases": 30,
+    "length": 6.126201897206534,
+    "risk": 0.0012707265411606495,
+    "median_ms": 0.3528689999825474,
+    "success": 0.9987666666666667
+  },
+  {
+    "sigma": 0.005,
+    "method": "cell_threshold",
+    "found": 30,
+    "cases": 30,
+    "length": 6.126201897206534,
+    "risk": 0.0012707265411606495,
+    "median_ms": 0.3070695000246815,
+    "success": 0.9987666666666667
+  },
+  {
+    "sigma": 0.005,
+    "method": "chance",
+    "found": 30,
+    "cases": 30,
+    "length": 6.105491219087879,
+    "risk": 0.004595544927907462,
+    "median_ms": 0.5791744999896764,
+    "success": 0.9957666666666667
+  },
+  {
+    "sigma": 0.005,
+    "method": "cvar",
+    "found": 30,
+    "cases": 30,
+    "length": 6.202141050308268,
+    "risk": 0.00012710170414434636,
+    "median_ms": 0.45986050008650636,
+    "success": 0.9999666666666667
+  },
+  {
+    "sigma": 0.015,
+    "method": "shortest",
+    "found": 30,
+    "cases": 30,
+    "length": 5.95361291288441,
+    "risk": 0.2598664585336133,
+    "median_ms": 0.17593550001038238,
+    "success": 0.7402
+  },
+  {
+    "sigma": 0.015,
+    "method": "weighted",
+    "found": 30,
+    "cases": 30,
+    "length": 6.236658847172692,
+    "risk": 0.0005393183860872545,
+    "median_ms": 0.3937580000297203,
+    "success": 0.9994
+  },
+  {
+    "sigma": 0.015,
+    "method": "cell_threshold",
+    "found": 30,
+    "cases": 30,
+    "length": 6.241540400819583,
+    "risk": 0.0005393941916328285,
+    "median_ms": 0.3279040000165878,
+    "success": 0.9994
+  },
+  {
+    "sigma": 0.015,
+    "method": "chance",
+    "found": 30,
+    "cases": 30,
+    "length": 6.236658847172692,
+    "risk": 0.0005393559333045935,
+    "median_ms": 0.6726579999849491,
+    "success": 0.9994
+  },
+  {
+    "sigma": 0.015,
+    "method": "cvar",
+    "found": 30,
+    "cases": 30,
+    "length": 6.2435624065455775,
+    "risk": 0.0004282615343145187,
+    "median_ms": 0.4948044999650847,
+    "success": 0.9996333333333334
+  },
+  {
+    "sigma": 0.03,
+    "method": "shortest",
+    "found": 30,
+    "cases": 30,
+    "length": 6.02264850661326,
+    "risk": 0.3371929765654846,
+    "median_ms": 0.16499299999850336,
+    "success": 0.6619333333333334
+  },
+  {
+    "sigma": 0.03,
+    "method": "weighted",
+    "found": 30,
+    "cases": 30,
+    "length": 6.561126137698284,
+    "risk": 0.10800873100281555,
+    "median_ms": 0.7600014999979976,
+    "success": 0.8887333333333334
+  },
+  {
+    "sigma": 0.03,
+    "method": "cell_threshold",
+    "found": 30,
+    "cases": 30,
+    "length": 6.566007691345174,
+    "risk": 0.11031524527639874,
+    "median_ms": 0.3586294999990969,
+    "success": 0.8857666666666667
+  },
+  {
+    "sigma": 0.03,
+    "method": "chance",
+    "found": 30,
+    "cases": 30,
+    "length": 6.989984361012051,
+    "risk": 0.0927994813219912,
+    "median_ms": 3.2688394999809134,
+    "success": 0.9074666666666666
+  },
+  {
+    "sigma": 0.03,
+    "method": "cvar",
+    "found": 30,
+    "cases": 30,
+    "length": 7.030568175054458,
+    "risk": 0.09186762650042776,
+    "median_ms": 1.7603415000166933,
+    "success": 0.9083666666666667
+  },
+  {
+    "sigma": 0.05,
+    "method": "shortest",
+    "found": 30,
+    "cases": 30,
+    "length": 6.207022603955158,
+    "risk": 0.8477518472333692,
+    "median_ms": 0.36286900001414324,
+    "success": 0.15233333333333332
+  },
+  {
+    "sigma": 0.05,
+    "method": "weighted",
+    "found": 30,
+    "cases": 30,
+    "length": 7.021642609955579,
+    "risk": 0.7731075754254747,
+    "median_ms": 1.4336649999791007,
+    "success": 0.22903333333333334
+  },
+  {
+    "sigma": 0.05,
+    "method": "cell_threshold",
+    "found": 0,
+    "cases": 30,
+    "length": null,
+    "risk": null,
+    "median_ms": 0.0011690000292219338,
+    "success": 0.0
+  },
+  {
+    "sigma": 0.05,
+    "method": "chance",
+    "found": 0,
+    "cases": 30,
+    "length": null,
+    "risk": null,
+    "median_ms": 0.04598049997639464,
+    "success": 0.0
+  },
+  {
+    "sigma": 0.05,
+    "method": "cvar",
+    "found": 30,
+    "cases": 30,
+    "length": 7.263267188006551,
+    "risk": 0.770368797345108,
+    "median_ms": 1.8765275000305337,
+    "success": 0.2312
+  }
+]
