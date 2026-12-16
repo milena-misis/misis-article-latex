@@ -1,0 +1,22 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "seed_range": [
+    0,
+    9
+  ],
+  "grid": 25,
+  "cell_m": 0.25,
+  "trials": 1000,
+  "sigmas": [
+    0.005,
+    0.015,
+    0.03,
+    0.05
+  ],
+  "weight_m": 10.0,
+  "alpha": 0.9,
+  "delta": 0.1,
+  "cell_threshold": 0.99
+}
